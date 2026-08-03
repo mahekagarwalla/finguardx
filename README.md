@@ -1,5 +1,6 @@
 # FinGuardX — Transaction Risk Assessment Platform
 **Multi-Tenant SaaS · Real-Time Risk Scoring · Credit Analysis**
+Collsborative project: KaviyaVarshini, Mahek, Rupa
 
 ---
 
